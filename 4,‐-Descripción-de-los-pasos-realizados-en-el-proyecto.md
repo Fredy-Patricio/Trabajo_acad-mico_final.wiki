@@ -1,6 +1,26 @@
 ## 4.1 Pasos para crear el primer dataset definitivo
-Instalación de librerías
 
+* Instalación de librerías de análisis de datos
+
+ import numpy as np
+ import pandas as pd
+
+** librerias de visualización
+import matplotlib.pyplot as plt
+import seaborn as sns
+from PIL.ImageColor import colormap
+%matplotlib inline
+#import pygwalker as pyg
+from bokeh.plotting import figure, output_notebook, show #que muestra el dibujo en el libro
+from bokeh.models import ColumnDataSource
+from bokeh.models.tools import HoverTool
+
+#libreria manejo de base de datos
+import sqlite3
+
+#ignore warnings
+import warnings
+warnings.filterwarnings('ignore')
 
 
 Se procede a guardar el dataframe en un nuevo archivo .csv final que se usara como la primera fuente de datos
