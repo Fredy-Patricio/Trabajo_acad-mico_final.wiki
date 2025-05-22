@@ -1,1 +1,15 @@
-Welcome to the Trabajo_acad-mico_final wiki!
+# Trabajo académico final escrito: Genera una aplicación de inteligencia artificial que use librerías de software libre a través de herramientas colaborativas
+
+# Planteamiento de la actividad
+* Seleccionar una plataforma: JupyterLab | Google Colab.
+* Usar dos datasets, uno que tiene origen en un CSV y otro que está en una base de datos.
+* Consumir la información de los datasets a través de la librería Pandas o similar.
+* Realizar visualizaciones a través de Matplotlib / Bokeh / PyWalker.
+* En el repositorio de GitHub, usted debe subir:
+    * El dataset inicial que será usado.
+    * El SQL de la base de datos.
+    * El script/notebook que genera la base de datos (si es necesario).
+    * El notebook donde se realizan los pasos descritos en la actividad.
+    * El dataset final usado.
+* En la wiki del repositorio de GitHub se debe crear el siguiente informe:
+        1. Introducción / 2. Marco teórico de las tecnologías/librerías usadas / 3. Descripción del dataset usado / 4. Descripción de los pasos realizados en el proyecto / 4.1. Incluir una breve descripción de las visualizaciones generadas / 5. Conclusiones / 6. Bibliografía.
