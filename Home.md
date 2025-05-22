@@ -1,3 +1,7 @@
+ # **UNIVERSIDAD TECNICA PARTICULAR DE LOJA**
+ # **HERRAMIENTAS INTELIGENCIA ARTIFICIAL**
+
+ # **NOMBRE**: Fredy Silva Célleri 
 # Trabajo académico final escrito: Genera una aplicación de inteligencia artificial que use librerías de software libre a través de herramientas colaborativas
 
 # Planteamiento de la actividad
