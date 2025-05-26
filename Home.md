@@ -1,4 +1,6 @@
  # **UNIVERSIDAD TECNICA PARTICULAR DE LOJA**
+![image](https://github.com/user-attachments/assets/240d8500-20a9-43e2-bee3-752a0f8f65ef)
+
  # **HERRAMIENTAS INTELIGENCIA ARTIFICIAL**
 
  # **NOMBRE**: Fredy Silva Célleri 
